@@ -5,7 +5,7 @@ In the daily affairs of parenting, bathing a baby is an extremely important part
 
 Silicone body scrubbers do have their unique features. Their material is soft and elastic, which significantly reduces the risk of scratching a baby's delicate skin compared to some traditional hard-bristled body scrubbers. Silicone itself is not prone to breeding bacteria and is relatively easy to clean and maintain hygiene, which is especially important in a humid bathroom environment. Their special design can also help parents clean various parts of a baby's body more comprehensively and carefully, such as the back, neck, and other areas that are difficult for the baby to clean by themselves.
 
-* * ![silicone body scrubber](https://www.beaut-lohas.com/wp-content/uploads/LMZ311-40.jpg)
+![silicone body scrubber](https://www.beaut-lohas.com/wp-content/uploads/LMZ311-40.jpg)
 
 
 However, using a silicone body scrubber to bathe a baby is not without concerns, and the following precautions must be taken seriously.
